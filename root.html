@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./style.css" />
+    <script src="./main.js" defer></script>
+  </head>
+  <body>
+    <div class="button-div">
+      <label>
+        H
+        <input type="range" min="0" max="360" value="50" id="slider-h" />
+        <span id="value-h">50</span>
+        S
+        <input type="range" min="0" max="100" value="50" id="slider-s" />
+        <span id="value-s">50</span>
+        L
+        <input type="range" min="0" max="100" value="50" id="slider-l" />
+        <span id="value-l">50</span>
+      </label>
+    </div>
+    <div class="box">
+      <h1 id="rgba-data">hsl(50, 50%, 50%)</h1>
+      <div class="box__color" id="c-box"></div>
+    </div>
+  </body>
+</html>
